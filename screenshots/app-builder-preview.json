@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Вереск",
+      "hasCanvas": false,
+      "bodyTextLen": 1038,
+      "bodyTextHash": "6c0a1c40961e947f9edb5e5d6dce74c05d958ea3834956dcbcfafee52822325c",
+      "bodyTextPrefix": "Вереск 2026 ДЕКАБРЬ Тихий свет Январь Февраль Март Апрель Май Ию",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Вереск",
+      "hasCanvas": false,
+      "bodyTextLen": 691,
+      "bodyTextHash": "3a67348f12a6324af45356dc8fec7140f5508b39731b882c87da1bf728377a2e",
+      "bodyTextPrefix": "Вереск 2026 ДЕКАБРЬ Тихий свет Январь Февраль Март Апрель Май Ию",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
